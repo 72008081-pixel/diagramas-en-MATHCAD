@@ -407,7 +407,7 @@ def generate_ulianov_pro_mcdx(template_path, out_path, spans, dist_loads, point_
                     p = r7.find(".//{http://schemas.mathsoft.com/math50}symEval/{http://schemas.mathsoft.com/math50}apply")
                     if p is not None and len(p) >= 2:
                         p.remove(p[1])
-                        p.append(build_chain(moment_eq_ast_terms))
+                        p.insert(1, build_chain(moment_eq_ast_terms))
                     res = r7.find(".//{http://schemas.mathsoft.com/math50}symResult/{http://schemas.mathsoft.com/math50}real")
                     if res is not None: res.text = f"{By_val:.1f}"
 
@@ -417,7 +417,7 @@ def generate_ulianov_pro_mcdx(template_path, out_path, spans, dist_loads, point_
                     p = r8.find(".//{http://schemas.mathsoft.com/math50}symEval/{http://schemas.mathsoft.com/math50}apply")
                     if p is not None and len(p) >= 2:
                         p.remove(p[1])
-                        p.append(build_chain(fy_eq_ast_terms))
+                        p.insert(1, build_chain(fy_eq_ast_terms))
                     res = r8.find(".//{http://schemas.mathsoft.com/math50}symResult/{http://schemas.mathsoft.com/math50}real")
                     if res is not None: res.text = f"{Ay_val:.1f}"
 
