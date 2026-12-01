@@ -51,6 +51,122 @@
     ::-webkit-scrollbar-track { background: #070d19; }
     ::-webkit-scrollbar-thumb { background: #1e293b; border-radius: 3px; }
     ::-webkit-scrollbar-thumb:hover { background: #38bdf8; }
+
+    /* ========================================== */
+    /* TEMA CLARO (ICONO LUNA / SOL)              */
+    /* ========================================== */
+    body.light-theme {
+      background-color: #f1f5f9 !important;
+      background-image:
+        radial-gradient(at 100% 0%, rgba(14, 165, 233, 0.08) 0px, transparent 50%),
+        radial-gradient(at 0% 100%, rgba(16, 185, 129, 0.08) 0px, transparent 50%),
+        linear-gradient(180deg, #f8fafc 0%, #e2e8f0 100%) !important;
+      color: #0f172a !important;
+    }
+    body.light-theme header {
+      background-color: rgba(255, 255, 255, 0.94) !important;
+      border-bottom-color: rgba(14, 165, 233, 0.25) !important;
+    }
+    body.light-theme header h1,
+    body.light-theme h2,
+    body.light-theme h3 {
+      color: #0f172a !important;
+    }
+    body.light-theme section.bg-slate-900\/95,
+    body.light-theme footer {
+      background-color: rgba(255, 255, 255, 0.92) !important;
+      border-color: #cbd5e1 !important;
+      color: #475569 !important;
+    }
+    body.light-theme .tech-border {
+      background-color: #ffffff !important;
+      border-color: #cbd5e1 !important;
+      box-shadow: 0 4px 16px -2px rgba(15, 23, 42, 0.08) !important;
+    }
+    body.light-theme #pythonEngineSection > div {
+      background-color: #ffffff !important;
+      border-color: rgba(16, 185, 129, 0.35) !important;
+    }
+    body.light-theme .bg-slate-950,
+    body.light-theme .bg-slate-950\/70,
+    body.light-theme .bg-slate-950\/60,
+    body.light-theme .bg-slate-950\/40 {
+      background-color: #f8fafc !important;
+      border-color: #cbd5e1 !important;
+    }
+    body.light-theme .bg-slate-900,
+    body.light-theme .bg-slate-900\/90,
+    body.light-theme .bg-slate-900\/80,
+    body.light-theme .bg-slate-900\/40 {
+      background-color: #ffffff !important;
+      border-color: #cbd5e1 !important;
+    }
+    body.light-theme .bg-slate-800:not(.text-white) {
+      background-color: #e2e8f0 !important;
+      color: #1e293b !important;
+      border-color: #cbd5e1 !important;
+    }
+    body.light-theme .bg-slate-800:not(.text-white):hover {
+      background-color: #cbd5e1 !important;
+    }
+    body.light-theme .text-white:not(.bg-gradient-to-r):not(.bg-sky-600) {
+      color: #0f172a !important;
+    }
+    body.light-theme .text-slate-200,
+    body.light-theme .text-slate-300 {
+      color: #1e293b !important;
+    }
+    body.light-theme .text-slate-400 {
+      color: #475569 !important;
+    }
+    body.light-theme .text-sky-300 { color: #0369a1 !important; }
+    body.light-theme .text-sky-400 { color: #0284c7 !important; }
+    body.light-theme .text-teal-300,
+    body.light-theme .text-teal-400 { color: #0f766e !important; }
+    body.light-theme .text-emerald-300,
+    body.light-theme .text-emerald-400 { color: #047857 !important; }
+    body.light-theme .text-purple-300,
+    body.light-theme .text-purple-400 { color: #6d28d9 !important; }
+    body.light-theme .text-amber-300,
+    body.light-theme .text-amber-400 { color: #b45309 !important; }
+    body.light-theme .bg-sky-950\/60,
+    body.light-theme .bg-sky-950\/40,
+    body.light-theme .bg-teal-950\/80,
+    body.light-theme .bg-teal-950\/60,
+    body.light-theme .bg-emerald-950,
+    body.light-theme .bg-emerald-950\/80,
+    body.light-theme .bg-emerald-950\/60,
+    body.light-theme .bg-emerald-950\/40,
+    body.light-theme .bg-purple-950\/60,
+    body.light-theme .bg-purple-950\/40,
+    body.light-theme .bg-amber-950\/80 {
+      background-color: #f1f5f9 !important;
+      border-color: #cbd5e1 !important;
+    }
+    body.light-theme .border-slate-800,
+    body.light-theme .border-slate-800\/80,
+    body.light-theme .border-slate-700 {
+      border-color: #cbd5e1 !important;
+    }
+    body.light-theme input,
+    body.light-theme select {
+      background-color: #ffffff !important;
+      color: #0f172a !important;
+      border-color: #94a3b8 !important;
+    }
+    body.light-theme #pythonOutput,
+    body.light-theme #mathcadMomentBox,
+    body.light-theme #mathcadShearBox {
+      color: #0f172a !important;
+    }
+    body.light-theme #btnToggleTheme {
+      background-color: #e2e8f0 !important;
+      color: #0f172a !important;
+      border-color: #94a3b8 !important;
+    }
+    body.light-theme ::-webkit-scrollbar-track { background: #e2e8f0; }
+    body.light-theme ::-webkit-scrollbar-thumb { background: #94a3b8; }
+    body.light-theme ::-webkit-scrollbar-thumb:hover { background: #0284c7; }
     
     /* Code styling */
     pre, code {
@@ -72,54 +188,70 @@
   <!-- ========================================== -->
   <!-- BARRA DE NAVEGACIÓN SUPERIOR               -->
   <!-- ========================================== -->
-  <header class="sticky top-0 z-50 bg-slate-900/90 backdrop-blur-md border-b border-sky-500/20 px-4 lg:px-8 py-3 flex flex-wrap items-center justify-between gap-3 shadow-lg">
-    <div class="flex items-center gap-3">
-      <div class="bg-gradient-to-r from-teal-500 to-sky-600 text-white font-black text-xs px-3 py-1.5 rounded-full shadow-md tracking-wider flex items-center gap-1.5 border border-sky-300/30">
-        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
-        PTC MATHCAD PRIME 11
+  <header class="sticky top-0 z-50 bg-slate-900/90 backdrop-blur-md border-b border-sky-500/20 px-4 lg:px-8 py-3 flex items-start justify-between gap-3 shadow-lg">
+    <div class="flex flex-wrap items-center justify-between gap-3 flex-1 min-w-0">
+      <div class="flex items-center gap-3">
+        <div class="bg-gradient-to-r from-teal-500 to-sky-600 text-white font-black text-xs px-3 py-1.5 rounded-full shadow-md tracking-wider flex items-center gap-1.5 border border-sky-300/30">
+          <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+          PTC MATHCAD PRIME 11
+        </div>
+        <div>
+          <h1 class="text-base lg:text-lg font-bold text-white flex items-center gap-2">
+            <span>CEREBRO ESTRUCTURAL</span>
+            <span class="text-sky-400 text-xs font-mono font-normal px-2 py-0.5 rounded bg-sky-950/60 border border-sky-800/60">v11.0 Live</span>
+          </h1>
+          <p class="text-xs text-slate-400 hidden sm:block">Generador y Analizador Seccional de Vigas por Funciones de Singularidad / Macaulay</p>
+        </div>
       </div>
-      <div>
-        <h1 class="text-base lg:text-lg font-bold text-white flex items-center gap-2">
-          <span>CEREBRO ESTRUCTURAL</span>
-          <span class="text-sky-400 text-xs font-mono font-normal px-2 py-0.5 rounded bg-sky-950/60 border border-sky-800/60">v11.0 Live</span>
-        </h1>
-        <p class="text-xs text-slate-400 hidden sm:block">Generador y Analizador Seccional de Vigas por Funciones de Singularidad / Macaulay</p>
+      
+      <div class="flex items-center gap-2 flex-wrap">
+              <a href="https://72008081-pixel.github.io/Ulianov-Continental/" class="px-3 py-1.5 text-xs font-bold rounded-lg bg-indigo-900/60 hover:bg-indigo-800 text-indigo-200 border border-indigo-700/60 flex items-center gap-1.5 transition"><span>🏠 Hub Principal</span></a>
+        <button onclick="openModal('manualModal')" class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 flex items-center gap-1.5 transition">
+          📖 Manual y Formulario
+        </button>
+        <button onclick="openModal('reportModal')" class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-slate-800 hover:bg-slate-700 text-sky-300 border border-sky-900/50 flex items-center gap-1.5 transition">
+          🖨️ Memoria Imprimible
+        </button>
+        <a href="./VIGA_600_1500_POR_TRAMOS_ULIANOV.mcdx" download class="px-3 py-1.5 text-xs font-bold rounded-lg bg-gradient-to-r from-purple-500 via-fuchsia-500 to-pink-500 hover:from-purple-400 hover:to-pink-400 text-white flex items-center gap-1.5 shadow-md transition transform active:scale-95 border border-fuchsia-300">
+          ✂️ Descargar POR TRAMOS / CORTES (.mcdx)
+        </a>
+        <a href="./VIGA_600_1500_POR_TRAMOS_ULIANOV.pdf" target="_blank" class="px-3 py-1.5 text-xs font-bold rounded-lg bg-slate-800 hover:bg-slate-700 text-fuchsia-300 border border-fuchsia-500/50 flex items-center gap-1.5 shadow-md transition">
+          📄 PDF Por Tramos
+        </a>
+                    <button onclick="generateUlianovProMCDX()" id="btnDownloadUlianovPro" class="px-3 py-1.5 text-xs font-bold rounded-lg bg-gradient-to-r from-emerald-500 via-teal-400 to-cyan-500 hover:from-emerald-400 hover:to-teal-300 text-slate-950 flex items-center gap-1.5 shadow-md transition transform active:scale-95 border border-teal-200">
+          💎 Descargar Formato Ulianov PRO (+ DCL Reacciones) (.mcdx)
+        </button>
+
+        <div class="inline-flex items-center gap-2 shrink-0">
+          <button onclick="generateUlianovMCDX()" id="btnDownloadUlianov" class="px-3 py-1.5 text-xs font-bold rounded-lg bg-gradient-to-r from-amber-400 via-yellow-400 to-amber-500 hover:from-amber-300 hover:to-yellow-300 text-slate-950 flex items-center gap-1.5 shadow-md transition transform active:scale-95 border border-yellow-200 whitespace-nowrap">
+            ⭐ Descargar Formato Ulianov (.mcdx)
+          </button>
+
+          <button onclick="generateUlianovSeccionesMCDX()" id="btnDownloadUlianovSecciones" class="px-3 py-1.5 text-xs font-bold rounded-lg bg-gradient-to-r from-amber-400 via-yellow-400 to-amber-500 hover:from-amber-300 hover:to-yellow-300 text-slate-950 flex items-center gap-1.5 shadow-md transition transform active:scale-95 border border-yellow-200 whitespace-nowrap">
+            <span aria-hidden="true">📐</span><span>Descargar formato por secciones</span>
+          </button>
+        </div>
+
+        <button onclick="generateMCDX()" id="btnDownloadMcdx" class="px-3 py-1.5 text-xs font-bold rounded-lg bg-gradient-to-r from-teal-500 to-sky-500 hover:from-teal-400 hover:to-sky-400 text-slate-950 flex items-center gap-1.5 shadow-md transition transform active:scale-95">
+          💾 Descargar .mcdx
+        </button>
+        <button onclick="generateNewPlantillaMCDX()" id="btnDownloadNuevaPlantilla" class="px-3 py-1.5 text-xs font-bold rounded-lg bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-400 hover:to-teal-400 text-slate-950 flex items-center gap-1.5 shadow-md transition transform active:scale-95">
+          📥 Descargar nueva plantilla
+        </button>
+        <a href="https://github.com/72008081-pixel/diagramas-en-MATHCAD" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700 flex items-center gap-1.5 transition">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"></path></svg>
+          GitHub
+        </a>
       </div>
     </div>
-    
-    <div class="flex items-center gap-2 flex-wrap">
-            <a href="https://72008081-pixel.github.io/Ulianov-Continental/" class="px-3 py-1.5 text-xs font-bold rounded-lg bg-indigo-900/60 hover:bg-indigo-800 text-indigo-200 border border-indigo-700/60 flex items-center gap-1.5 transition"><span>🏠 Hub Principal</span></a>
-      <button onclick="openModal('manualModal')" class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 flex items-center gap-1.5 transition">
-        📖 Manual y Formulario
-      </button>
-      <button onclick="openModal('reportModal')" class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-slate-800 hover:bg-slate-700 text-sky-300 border border-sky-900/50 flex items-center gap-1.5 transition">
-        🖨️ Memoria Imprimible
-      </button>
-      <a href="./VIGA_600_1500_POR_TRAMOS_ULIANOV.mcdx" download class="px-3 py-1.5 text-xs font-bold rounded-lg bg-gradient-to-r from-purple-500 via-fuchsia-500 to-pink-500 hover:from-purple-400 hover:to-pink-400 text-white flex items-center gap-1.5 shadow-md transition transform active:scale-95 border border-fuchsia-300">
-        ✂️ Descargar POR TRAMOS / CORTES (.mcdx)
-      </a>
-      <a href="./VIGA_600_1500_POR_TRAMOS_ULIANOV.pdf" target="_blank" class="px-3 py-1.5 text-xs font-bold rounded-lg bg-slate-800 hover:bg-slate-700 text-fuchsia-300 border border-fuchsia-500/50 flex items-center gap-1.5 shadow-md transition">
-        📄 PDF Por Tramos
-      </a>
-                  <button onclick="generateUlianovProMCDX()" id="btnDownloadUlianovPro" class="px-3 py-1.5 text-xs font-bold rounded-lg bg-gradient-to-r from-emerald-500 via-teal-400 to-cyan-500 hover:from-emerald-400 hover:to-teal-300 text-slate-950 flex items-center gap-1.5 shadow-md transition transform active:scale-95 border border-teal-200">
-        💎 Descargar Formato Ulianov PRO (+ DCL Reacciones) (.mcdx)
-      </button>
-
-      <button onclick="generateUlianovMCDX()" id="btnDownloadUlianov" class="px-3 py-1.5 text-xs font-bold rounded-lg bg-gradient-to-r from-amber-400 via-yellow-400 to-amber-500 hover:from-amber-300 hover:to-yellow-300 text-slate-950 flex items-center gap-1.5 shadow-md transition transform active:scale-95 border border-yellow-200">
-        ⭐ Descargar Formato Ulianov (.mcdx)
-      </button>
-
-      <button onclick="generateMCDX()" id="btnDownloadMcdx" class="px-3 py-1.5 text-xs font-bold rounded-lg bg-gradient-to-r from-teal-500 to-sky-500 hover:from-teal-400 hover:to-sky-400 text-slate-950 flex items-center gap-1.5 shadow-md transition transform active:scale-95">
-        💾 Descargar .mcdx
-      </button>
-      <button onclick="generateNewPlantillaMCDX()" id="btnDownloadNuevaPlantilla" class="px-3 py-1.5 text-xs font-bold rounded-lg bg-gradient-to-r from-emerald-500 to-teal-500 hover:from-emerald-400 hover:to-teal-400 text-slate-950 flex items-center gap-1.5 shadow-md transition transform active:scale-95">
-        📥 Descargar nueva plantilla
-      </button>
-      <a href="https://github.com/72008081-pixel/diagramas-en-MATHCAD" target="_blank" rel="noopener noreferrer" class="px-3 py-1.5 text-xs font-semibold rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 border border-slate-700 flex items-center gap-1.5 transition">
-        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" clip-rule="evenodd"></path></svg>
-        GitHub
-      </a>
-    </div>
+    <button onclick="toggleTheme()" id="btnToggleTheme" type="button" title="Cambiar entre fondo oscuro y fondo claro" aria-label="Cambiar entre fondo oscuro y fondo claro" class="shrink-0 self-start p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-amber-300 border border-slate-700 flex items-center justify-center transition shadow-sm">
+      <svg id="iconThemeMoon" class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M21.752 15.002A9.718 9.718 0 0118 15.75c-5.385 0-9.75-4.365-9.75-9.75 0-1.33.266-2.597.748-3.752A9.753 9.753 0 003 11.25C3 16.635 7.365 21 12.75 21a9.753 9.753 0 009.002-5.998z"/>
+      </svg>
+      <svg id="iconThemeSun" class="w-4 h-4 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M12 3v2.25m6.364.386l-1.591 1.591M21 12h-2.25m-.386 6.364l-1.591-1.591M12 18.75V21m-4.773-4.227l-1.591 1.591M5.25 12H3m4.227-4.773L5.636 5.636M15.75 12a3.75 3.75 0 11-7.5 0 3.75 3.75 0 017.5 0z"/>
+      </svg>
+    </button>
   </header>
 
   <!-- ========================================== -->
@@ -409,6 +541,9 @@
           <button onclick="generateUlianovMCDX()" class="px-2.5 py-1 text-xs rounded bg-amber-500/20 hover:bg-amber-500/30 text-amber-300 border border-amber-500/50 font-bold transition flex items-center gap-1 shadow-sm">
             ⭐ Formato Único Ulianov (.mcdx)
           </button>
+          <button onclick="generateUlianovSeccionesMCDX()" class="px-2.5 py-1 text-xs rounded bg-gradient-to-r from-amber-400 via-yellow-400 to-amber-500 hover:from-amber-300 hover:to-yellow-300 text-slate-950 border border-yellow-200 font-bold transition flex items-center gap-1 shadow-sm">
+            📐 Descargar formato por secciones (.mcdx)
+          </button>
           <button onclick="generateUlianovProMCDX()" class="px-2.5 py-1 text-xs rounded bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-300 border border-emerald-500/50 font-bold transition flex items-center gap-1 shadow-sm">
             💎 Formato Ulianov PRO (con DCL Reacciones) (.mcdx)
           </button>
@@ -646,8 +781,36 @@
       }
     };
 
+    // GESTIÓN DE TEMA OSCURO / CLARO
+    function applyTheme(mode) {
+      const isLight = (mode === 'light');
+      document.body.classList.toggle('light-theme', isLight);
+      const moon = document.getElementById('iconThemeMoon');
+      const sun = document.getElementById('iconThemeSun');
+      if (moon && sun) {
+        moon.classList.toggle('hidden', isLight);
+        sun.classList.toggle('hidden', !isLight);
+      }
+      try {
+        localStorage.setItem('ulianov_mathcad_theme', isLight ? 'light' : 'dark');
+      } catch (e) {}
+    }
+
+    function toggleTheme() {
+      const isCurrentlyLight = document.body.classList.contains('light-theme');
+      const nextMode = isCurrentlyLight ? 'dark' : 'light';
+      applyTheme(nextMode);
+      calculateAndRender();
+      showToast(nextMode === 'light' ? '☀️ Tema claro activado' : '🌙 Tema oscuro activado');
+    }
+
     // INICIALIZACIÓN AL CARGAR LA PÁGINA
     window.addEventListener('DOMContentLoaded', () => {
+      let savedTheme = 'dark';
+      try {
+        savedTheme = localStorage.getItem('ulianov_mathcad_theme') || 'dark';
+      } catch (e) {}
+      applyTheme(savedTheme);
       buildSpanButtons();
       renderAllInputs();
       calculateAndRender();
@@ -1097,17 +1260,67 @@
     // ==========================================
     function renderBeamCanvas() {
       const canvas = document.getElementById('beamCanvas');
-      if (window.canvasViewMode === 'dcl' && typeof renderDCLCanvas === 'function') {
-        const ctx = canvas.getContext('2d');
-        renderDCLCanvas(ctx, canvas.width, canvas.height);
+      if (!canvas) return;
+      const isLight = document.body.classList.contains('light-theme');
+      const ctx = canvas.getContext('2d');
+      if (window.canvasViewMode === 'dcl' && typeof renderDCLToContext === 'function') {
+        renderDCLToContext(ctx, canvas.width, canvas.height, isLight);
         return;
       }
-      const ctx = canvas.getContext('2d');
-      const w = canvas.width;
-      const h = canvas.height;
-      
+      renderBeamToContext(ctx, canvas.width, canvas.height, isLight);
+    }
+
+    function renderBeamToContext(ctx, w, h, lightMode) {
+      const pal = lightMode ? {
+        bg: '#ffffff',
+        cutLine: '#b45309',
+        cutText: '#92400e',
+        qFill: 'rgba(220, 38, 38, 0.10)',
+        qStroke: '#dc2626',
+        qText: '#b91c1c',
+        beamOuter: '#1e293b',
+        beamInner: '#64748b',
+        supStroke: '#059669',
+        supFill: '#ecfdf5',
+        rollerFill: '#059669',
+        nodeFill: '#059669',
+        nodeStroke: '#ffffff',
+        nodeText: '#0f172a',
+        pColor: '#dc2626',
+        pText: '#b91c1c',
+        mColor: '#7e22ce',
+        mText: '#6b21a8',
+        dimLine: '#475569',
+        dimText: '#0f172a',
+        totLine: '#0369a1',
+        totText: '#0369a1'
+      } : {
+        bg: '#090e17',
+        cutLine: '#f59e0b',
+        cutText: '#fef08a',
+        qFill: 'rgba(251, 191, 36, 0.18)',
+        qStroke: '#fbbf24',
+        qText: '#fef08a',
+        beamOuter: '#38bdf8',
+        beamInner: '#ffffff',
+        supStroke: '#0284c7',
+        supFill: '#0f172a',
+        rollerFill: '#38bdf8',
+        nodeFill: '#0ea5e9',
+        nodeStroke: '#ffffff',
+        nodeText: '#94a3b8',
+        pColor: '#f43f5e',
+        pText: '#fecdd3',
+        mColor: '#c084fc',
+        mText: '#e9d5ff',
+        dimLine: '#64748b',
+        dimText: '#cbd5e1',
+        totLine: '#0284c7',
+        totText: '#38bdf8'
+      };
+
       // Limpiar fondo
-      ctx.fillStyle = '#090e17';
+      ctx.fillStyle = pal.bg;
       ctx.fillRect(0, 0, w, h);
 
       const coords = getNodeCoords();
@@ -1128,7 +1341,7 @@
         const xCutVal = coords[i] + state.spans[i] / 2.0;
         const cxCut = toCanvasX(xCutVal);
 
-        ctx.strokeStyle = '#f59e0b';
+        ctx.strokeStyle = pal.cutLine;
         ctx.lineWidth = 1.5;
         ctx.setLineDash([5, 4]);
         ctx.beginPath();
@@ -1138,7 +1351,7 @@
         ctx.setLineDash([]);
 
         // Etiqueta del corte
-        ctx.fillStyle = '#fef08a';
+        ctx.fillStyle = pal.cutText;
         ctx.font = 'bold 10px monospace';
         ctx.textAlign = 'center';
         ctx.fillText(`Corte ${i + 1}-${i + 1}`, cxCut, 30);
@@ -1154,11 +1367,11 @@
           const topY = beamY - blockH;
 
           // Área sombreada
-          ctx.fillStyle = 'rgba(251, 191, 36, 0.18)';
+          ctx.fillStyle = pal.qFill;
           ctx.fillRect(x1, topY, x2 - x1, blockH);
 
           // Borde superior
-          ctx.strokeStyle = '#fbbf24';
+          ctx.strokeStyle = pal.qStroke;
           ctx.lineWidth = 1.8;
           ctx.beginPath();
           ctx.moveTo(x1, topY);
@@ -1169,11 +1382,11 @@
           const numArrows = Math.max(2, Math.floor((x2 - x1) / 22));
           for (let a = 0; a <= numArrows; a++) {
             const ax = x1 + a * ((x2 - x1) / numArrows);
-            drawArrowDown(ctx, ax, topY, beamY, '#fbbf24');
+            drawArrowDown(ctx, ax, topY, beamY, pal.qStroke);
           }
 
           // Etiqueta de valor
-          ctx.fillStyle = '#fef08a';
+          ctx.fillStyle = pal.qText;
           ctx.font = 'bold 11px monospace';
           ctx.textAlign = 'center';
           ctx.fillText(`q${i + 1}=${q} kg/m`, (x1 + x2) / 2, topY - 6);
@@ -1181,7 +1394,7 @@
       }
 
       // 3. DIBUJAR VIGA (EJE NEUTRO PRINCIPAL)
-      ctx.strokeStyle = '#38bdf8';
+      ctx.strokeStyle = pal.beamOuter;
       ctx.lineWidth = 7;
       ctx.lineCap = 'round';
       ctx.beginPath();
@@ -1189,8 +1402,8 @@
       ctx.lineTo(toCanvasX(Ltot), beamY);
       ctx.stroke();
 
-      // Borde interior blanco
-      ctx.strokeStyle = '#ffffff';
+      // Línea interior
+      ctx.strokeStyle = pal.beamInner;
       ctx.lineWidth = 1.5;
       ctx.beginPath();
       ctx.moveTo(toCanvasX(0), beamY);
@@ -1203,24 +1416,24 @@
         const nx = toCanvasX(coords[i]);
 
         if (sup === 'pin') {
-          drawPinSupport(ctx, nx, beamY);
+          drawPinSupport(ctx, nx, beamY, pal);
         } else if (sup === 'roller') {
-          drawRollerSupport(ctx, nx, beamY);
+          drawRollerSupport(ctx, nx, beamY, pal);
         } else if (sup === 'fixed') {
-          drawFixedSupport(ctx, nx, beamY, i === 0 ? 'left' : 'right');
+          drawFixedSupport(ctx, nx, beamY, i === 0 ? 'left' : 'right', pal);
         }
 
         // Nudo círculo
-        ctx.fillStyle = '#0ea5e9';
+        ctx.fillStyle = pal.nodeFill;
         ctx.beginPath();
         ctx.arc(nx, beamY, 4, 0, Math.PI * 2);
         ctx.fill();
-        ctx.strokeStyle = '#ffffff';
+        ctx.strokeStyle = pal.nodeStroke;
         ctx.lineWidth = 1.2;
         ctx.stroke();
 
         // Letra del nudo
-        ctx.fillStyle = '#94a3b8';
+        ctx.fillStyle = pal.nodeText;
         ctx.font = 'bold 10px sans-serif';
         ctx.textAlign = 'center';
         ctx.fillText(String.fromCharCode(65 + i), nx, beamY + 45);
@@ -1232,9 +1445,9 @@
         if (P > 0) {
           const px = toCanvasX(coords[i]);
           const arrowLen = 50;
-          drawThickArrowDown(ctx, px, beamY - arrowLen, beamY, '#f43f5e');
+          drawThickArrowDown(ctx, px, beamY - arrowLen, beamY, pal.pColor);
 
-          ctx.fillStyle = '#fecdd3';
+          ctx.fillStyle = pal.pText;
           ctx.font = 'bold 11px monospace';
           ctx.textAlign = 'center';
           ctx.fillText(`P${i}=${P} kg`, px, beamY - arrowLen - 6);
@@ -1246,9 +1459,9 @@
         const M = state.appliedMoments[i] || 0;
         if (M !== 0) {
           const mx = toCanvasX(coords[i]);
-          drawMomentArc(ctx, mx, beamY, 24, M > 0, '#c084fc');
+          drawMomentArc(ctx, mx, beamY, 24, M > 0, pal.mColor);
 
-          ctx.fillStyle = '#e9d5ff';
+          ctx.fillStyle = pal.mText;
           ctx.font = 'bold 11px monospace';
           ctx.textAlign = 'center';
           ctx.fillText(`M${i}=${M} kg·m`, mx, beamY - 32);
@@ -1261,7 +1474,7 @@
         const x1 = toCanvasX(coords[i]);
         const x2 = toCanvasX(coords[i + 1]);
 
-        ctx.strokeStyle = '#64748b';
+        ctx.strokeStyle = pal.dimLine;
         ctx.lineWidth = 1;
         ctx.beginPath();
         ctx.moveTo(x1, dimY);
@@ -1273,7 +1486,7 @@
         ctx.lineTo(x2, dimY + 4);
         ctx.stroke();
 
-        ctx.fillStyle = '#cbd5e1';
+        ctx.fillStyle = pal.dimText;
         ctx.font = '10px monospace';
         ctx.textAlign = 'center';
         ctx.fillText(`L${i + 1}=${state.spans[i]}m`, (x1 + x2) / 2, dimY - 3);
@@ -1283,7 +1496,7 @@
       const totDimY = beamY + 84;
       const xStart = toCanvasX(0);
       const xEnd = toCanvasX(Ltot);
-      ctx.strokeStyle = '#0284c7';
+      ctx.strokeStyle = pal.totLine;
       ctx.lineWidth = 1.2;
       ctx.beginPath();
       ctx.moveTo(xStart, totDimY);
@@ -1294,7 +1507,7 @@
       ctx.lineTo(xEnd, totDimY + 5);
       ctx.stroke();
 
-      ctx.fillStyle = '#38bdf8';
+      ctx.fillStyle = pal.totText;
       ctx.font = 'bold 11px monospace';
       ctx.textAlign = 'center';
       ctx.fillText(`Ltot = ${Ltot.toFixed(2)} m`, (xStart + xEnd) / 2, totDimY - 3);
@@ -1335,9 +1548,9 @@
       ctx.fill();
     }
 
-    function drawPinSupport(ctx, x, y) {
-      ctx.strokeStyle = '#0284c7';
-      ctx.fillStyle = '#0f172a';
+    function drawPinSupport(ctx, x, y, pal) {
+      ctx.strokeStyle = pal ? pal.supStroke : '#0284c7';
+      ctx.fillStyle = pal ? pal.supFill : '#0f172a';
       ctx.lineWidth = 1.8;
       ctx.beginPath();
       ctx.moveTo(x, y);
@@ -1363,19 +1576,19 @@
       }
     }
 
-    function drawRollerSupport(ctx, x, y) {
-      drawPinSupport(ctx, x, y);
+    function drawRollerSupport(ctx, x, y, pal) {
+      drawPinSupport(ctx, x, y, pal);
       // Rodillos
-      ctx.fillStyle = '#38bdf8';
+      ctx.fillStyle = pal ? pal.rollerFill : '#38bdf8';
       ctx.beginPath();
       ctx.arc(x - 6, y + 23, 2.5, 0, Math.PI * 2);
       ctx.arc(x + 6, y + 23, 2.5, 0, Math.PI * 2);
       ctx.fill();
     }
 
-    function drawFixedSupport(ctx, x, y, side) {
+    function drawFixedSupport(ctx, x, y, side, pal) {
       const dir = side === 'left' ? -1 : 1;
-      ctx.strokeStyle = '#0284c7';
+      ctx.strokeStyle = pal ? pal.supStroke : '#0284c7';
       ctx.lineWidth = 3;
       ctx.beginPath();
       ctx.moveTo(x, y - 25);
@@ -1451,6 +1664,10 @@
         : `Q(x) continuo`;
       document.getElementById('labelMaxMoment').innerText = `Mmax = ${maxMVal > 0 ? '+' : ''}${maxMVal.toFixed(2)} kg·m (x = ${maxMX.toFixed(2)} m)`;
 
+      const isLightChart = document.body.classList.contains('light-theme');
+      const chartTickColor = isLightChart ? '#334155' : '#64748b';
+      const chartGridColor = isLightChart ? 'rgba(148, 163, 184, 0.35)' : 'rgba(51, 65, 85, 0.3)';
+
       // CHART DFC
       const ctxQ = document.getElementById('chartDFC').getContext('2d');
       if (chartDFCInstance) chartDFCInstance.destroy();
@@ -1486,12 +1703,12 @@
           scales: {
             x: {
               display: true,
-              ticks: { maxTicksLimit: 10, color: '#64748b', font: { size: 9, family: 'monospace' } },
-              grid: { color: 'rgba(51, 65, 85, 0.3)' }
+              ticks: { maxTicksLimit: 10, color: chartTickColor, font: { size: 9, family: 'monospace' } },
+              grid: { color: chartGridColor }
             },
             y: {
-              ticks: { color: '#64748b', font: { size: 9, family: 'monospace' } },
-              grid: { color: 'rgba(51, 65, 85, 0.3)' }
+              ticks: { color: chartTickColor, font: { size: 9, family: 'monospace' } },
+              grid: { color: chartGridColor }
             }
           }
         }
@@ -1531,12 +1748,12 @@
           scales: {
             x: {
               display: true,
-              ticks: { maxTicksLimit: 10, color: '#64748b', font: { size: 9, family: 'monospace' } },
-              grid: { color: 'rgba(51, 65, 85, 0.3)' }
+              ticks: { maxTicksLimit: 10, color: chartTickColor, font: { size: 9, family: 'monospace' } },
+              grid: { color: chartGridColor }
             },
             y: {
-              ticks: { color: '#64748b', font: { size: 9, family: 'monospace' } },
-              grid: { color: 'rgba(51, 65, 85, 0.3)' }
+              ticks: { color: chartTickColor, font: { size: 9, family: 'monospace' } },
+              grid: { color: chartGridColor }
             }
           }
         }
@@ -1627,13 +1844,27 @@
       });
     }
 
+    function renderWhiteExportPng(mode) {
+      const offCanvas = document.createElement('canvas');
+      offCanvas.width = 900;
+      offCanvas.height = 280;
+      const offCtx = offCanvas.getContext('2d');
+      if (mode === 'dcl') {
+        renderDCLToContext(offCtx, 900, 280, true);
+      } else {
+        renderBeamToContext(offCtx, 900, 280, true);
+      }
+      return offCanvas.toDataURL('image/png');
+    }
+
     function downloadCanvasImage() {
-      const canvas = document.getElementById('beamCanvas');
       const link = document.createElement('a');
-      link.download = 'Esquema_Viga_Cortes_Mathcad.png';
-      link.href = canvas.toDataURL('image/png');
+      link.download = window.canvasViewMode === 'dcl'
+        ? 'DCL_Reacciones_Mathcad.png'
+        : 'Esquema_Viga_Cortes_Mathcad.png';
+      link.href = renderWhiteExportPng(window.canvasViewMode);
       link.click();
-      showToast('Esquema en PNG descargado');
+      showToast('Esquema en PNG (fondo blanco) descargado');
     }
 
     // ==========================================
@@ -1686,417 +1917,460 @@
 
 
     function renderDCLCanvas(ctx, w, h) {
+      const isLight = document.body.classList.contains('light-theme');
+      renderDCLToContext(ctx, w, h, isLight);
+    }
+
+    function renderDCLToContext(ctx, w, h, lightMode) {
+      const pal = lightMode ? {
+        bg: '#ffffff',
+        badgeBg: '#ecfdf5',
+        badgeBorder: '#059669',
+        badgeText: '#065f46',
+        beamOuter: '#1e293b',
+        beamInner: '#64748b',
+        qFill: 'rgba(220, 38, 38, 0.08)',
+        qStroke: '#dc2626',
+        rArrow: '#b91c1c',
+        rText: '#b91c1c',
+        rSubText: '#991b1b',
+        pColor: '#dc2626',
+        pText: '#b91c1c',
+        mColor: '#7e22ce',
+        mText: '#6b21a8',
+        reacA: '#059669',
+        reacAText: '#047857',
+        reacB: '#0284c7',
+        reacBText: '#0369a1',
+        nodeStroke: '#ffffff',
+        dimLine: '#475569',
+        dimText: '#0f172a'
+      } : {
+        bg: '#090e17',
+        badgeBg: '#1e293b',
+        badgeBorder: '#059669',
+        badgeText: '#34d399',
+        beamOuter: '#38bdf8',
+        beamInner: '#ffffff',
+        qFill: 'rgba(30, 58, 138, 0.25)',
+        qStroke: '#2563eb',
+        rArrow: '#eab308',
+        rText: '#fef08a',
+        rSubText: '#fde047',
+        pColor: '#f43f5e',
+        pText: '#fecdd3',
+        mColor: '#c084fc',
+        mText: '#e9d5ff',
+        reacA: '#10b981',
+        reacAText: '#6ee7b7',
+        reacB: '#06b6d4',
+        reacBText: '#67e8f9',
+        nodeStroke: '#ffffff',
+        dimLine: '#475569',
+        dimText: '#94a3b8'
+      };
 
       // Limpiar fondo
-
-      ctx.fillStyle = '#090e17';
-
+      ctx.fillStyle = pal.bg;
       ctx.fillRect(0, 0, w, h);
 
-
-
       const coords = getNodeCoords();
-
       const Ltot = coords[coords.length - 1];
-
       if (Ltot <= 0) return;
 
-
-
       const padX = 70;
-
       const beamY = 150;
-
       const beamLen = w - padX * 2;
-
       const scaleX = beamLen / Ltot;
 
-
-
       function toCanvasX(xVal) {
-
         return padX + xVal * scaleX;
-
       }
-
-
 
       // 1. Badge DCL
-
-      ctx.fillStyle = '#1e293b';
-
-      ctx.fillRect(padX, 12, 330, 24);
-
-      ctx.strokeStyle = '#059669';
-
+      ctx.fillStyle = pal.badgeBg;
+      ctx.fillRect(padX, 12, 340, 24);
+      ctx.strokeStyle = pal.badgeBorder;
       ctx.lineWidth = 1;
-
-      ctx.strokeRect(padX, 12, 330, 24);
-
-      ctx.fillStyle = '#34d399';
-
+      ctx.strokeRect(padX, 12, 340, 24);
+      ctx.fillStyle = pal.badgeText;
       ctx.font = 'bold 10px monospace';
-
       ctx.textAlign = 'left';
-
       ctx.fillText('DCL - EQUILIBRIO ESTÁTICO (REACCIONES Y RESULTANTES)', padX + 8, 28);
 
-
-
       // 2. Viga
-
-      ctx.strokeStyle = '#38bdf8';
-
+      ctx.strokeStyle = pal.beamOuter;
       ctx.lineWidth = 7;
-
       ctx.lineCap = 'round';
-
       ctx.beginPath();
-
       ctx.moveTo(toCanvasX(0), beamY);
-
       ctx.lineTo(toCanvasX(Ltot), beamY);
-
       ctx.stroke();
 
-
-
-      ctx.strokeStyle = '#ffffff';
-
+      ctx.strokeStyle = pal.beamInner;
       ctx.lineWidth = 1.5;
-
       ctx.beginPath();
-
       ctx.moveTo(toCanvasX(0), beamY);
-
       ctx.lineTo(toCanvasX(Ltot), beamY);
-
       ctx.stroke();
 
-
-
-      const supNodes = Object.keys(state.supports).map(Number).sort((a,b)=>a-b);
-
+      const supNodes = Object.keys(state.supports)
+        .map(Number)
+        .filter(n => n <= state.numSpans && state.supports[n] !== 'free')
+        .sort((a,b)=>a-b);
+      const isFixedOnly = (supNodes.length === 1 && state.supports[supNodes[0]] === 'fixed');
       const idxA = supNodes.length > 0 ? supNodes[0] : 0;
-
-      const idxB = supNodes.length > 1 ? supNodes[1] : state.numSpans;
-
+      const idxB = (!isFixedOnly && supNodes.length > 1) ? supNodes[1] : (isFixedOnly ? null : state.numSpans);
       const xA = coords[idxA];
-
-      const xB = coords[idxB];
-
-      const dAB = xB - xA;
-
-
-
-      // Calcular reacciones
-
-      let momVal = 0.0;
-
-      let totalDown = 0.0;
-
-      for (let i = 0; i < state.numSpans; i++) {
-
-        const qv = state.distLoads[i] || 0.0;
-
-        if (qv > 0) {
-
-          const len_i = state.spans[i];
-
-          const xcg_i = coords[i] + len_i / 2.0;
-
-          momVal += qv * len_i * (xcg_i - xA);
-
-          totalDown += qv * len_i;
-
-        }
-
-      }
-
-      for (let i = 0; i <= state.numSpans; i++) {
-
-        const pval = state.pointLoads[i] || 0;
-
-        if (pval > 0) {
-
-          momVal += pval * (coords[i] - xA);
-
-          totalDown += pval;
-
-        }
-
-        const mval = state.appliedMoments[i] || 0;
-
-        if (mval !== 0) momVal += mval;
-
-      }
-
-      const By_val = dAB !== 0 ? momVal / dAB : 0.0;
-
-      const Ay_val = totalDown - By_val;
-
-
+      const xB = idxB !== null ? coords[idxB] : null;
+      const Ay_val = state.reactions.VA || 0.0;
+      const By_val = state.reactions.VD || 0.0;
 
       // 3. Cargas distribuidas con Resultantes Equivalentes
-
       for (let i = 0; i < state.numSpans; i++) {
-
         const qv = state.distLoads[i] || 0;
-
         if (qv > 0) {
-
           const x1 = toCanvasX(coords[i]);
-
           const x2 = toCanvasX(coords[i + 1]);
-
           const blockH = 30;
-
           const topY = beamY - blockH;
 
-
-
           // Área suave
-
-          ctx.fillStyle = 'rgba(30, 58, 138, 0.25)';
-
+          ctx.fillStyle = pal.qFill;
           ctx.fillRect(x1, topY, x2 - x1, blockH);
-
-          ctx.strokeStyle = '#2563eb';
-
+          ctx.strokeStyle = pal.qStroke;
           ctx.lineWidth = 1;
-
           ctx.setLineDash([3, 3]);
-
           ctx.strokeRect(x1, topY, x2 - x1, blockH);
-
           ctx.setLineDash([]);
 
-
-
           // Resultante R en baricentro
-
           const xcg = coords[i] + state.spans[i] / 2.0;
-
           const cxG = toCanvasX(xcg);
-
           const R_val = qv * state.spans[i];
-
           const dToA = xcg - xA;
 
-
-
-          drawThickArrowDown(ctx, cxG, beamY - 65, beamY, '#eab308');
-
-          ctx.fillStyle = '#fef08a';
-
+          drawThickArrowDown(ctx, cxG, beamY - 65, beamY, pal.rArrow);
+          ctx.fillStyle = pal.rText;
           ctx.font = 'bold 11px monospace';
-
           ctx.textAlign = 'center';
-
           ctx.fillText(`R${i+1}=${R_val.toFixed(0)} kg`, cxG, beamY - 72);
-
-          ctx.fillStyle = '#fde047';
-
+          ctx.fillStyle = pal.rSubText;
           ctx.font = '10px monospace';
-
           ctx.fillText(`(d=${Math.abs(dToA).toFixed(1)}m)`, cxG, beamY - 45);
-
         }
-
       }
-
-
 
       // 4. Cargas puntuales
-
       for (let i = 0; i <= state.numSpans; i++) {
-
         const P = state.pointLoads[i] || 0;
-
         if (P > 0) {
-
           const px = toCanvasX(coords[i]);
-
-          drawThickArrowDown(ctx, px, beamY - 55, beamY, '#f43f5e');
-
-          ctx.fillStyle = '#fecdd3';
-
+          drawThickArrowDown(ctx, px, beamY - 55, beamY, pal.pColor);
+          ctx.fillStyle = pal.pText;
           ctx.font = 'bold 11px monospace';
-
           ctx.textAlign = 'center';
-
           ctx.fillText(`P${i}=${P} kg`, px, beamY - 62);
-
         }
-
       }
-
-
 
       // 5. Momentos
-
       for (let i = 0; i <= state.numSpans; i++) {
-
         const M = state.appliedMoments[i] || 0;
-
         if (M !== 0) {
-
           const mx = toCanvasX(coords[i]);
-
-          drawMomentArc(ctx, mx, beamY, 22, M > 0, '#c084fc');
-
-          ctx.fillStyle = '#e9d5ff';
-
+          drawMomentArc(ctx, mx, beamY, 22, M > 0, pal.mColor);
+          ctx.fillStyle = pal.mText;
           ctx.font = 'bold 11px monospace';
-
           ctx.textAlign = 'center';
-
           ctx.fillText(`M${i}=${M} kg·m`, mx, beamY - 30);
-
         }
-
       }
-
-
 
       // 6. FLECHAS DE REACCIÓN EN APOYOS (HACIA ARRIBA)
-
-      // Ay
-
       const cxA = toCanvasX(xA);
-
-      ctx.strokeStyle = '#10b981';
-
-      ctx.fillStyle = '#10b981';
-
+      ctx.strokeStyle = pal.reacA;
+      ctx.fillStyle = pal.reacA;
       ctx.lineWidth = 3.5;
-
       ctx.beginPath();
-
       ctx.moveTo(cxA, beamY + 65);
-
       ctx.lineTo(cxA, beamY + 5);
-
       ctx.stroke();
-
       ctx.beginPath();
-
       ctx.moveTo(cxA, beamY);
-
       ctx.lineTo(cxA - 6, beamY + 12);
-
       ctx.lineTo(cxA + 6, beamY + 12);
-
       ctx.closePath();
-
       ctx.fill();
 
-
-
-      ctx.fillStyle = '#6ee7b7';
-
+      ctx.fillStyle = pal.reacAText;
       ctx.font = 'bold 11px monospace';
-
       ctx.textAlign = 'center';
-
       ctx.fillText(`Ay = ${Ay_val.toFixed(1)} kg`, cxA, beamY + 78);
 
-
-
-      // By
-
-      const cxB = toCanvasX(xB);
-
-      ctx.strokeStyle = '#06b6d4';
-
-      ctx.fillStyle = '#06b6d4';
-
-      ctx.lineWidth = 3.5;
-
-      ctx.beginPath();
-
-      ctx.moveTo(cxB, beamY + 65);
-
-      ctx.lineTo(cxB, beamY + 5);
-
-      ctx.stroke();
-
-      ctx.beginPath();
-
-      ctx.moveTo(cxB, beamY);
-
-      ctx.lineTo(cxB - 6, beamY + 12);
-
-      ctx.lineTo(cxB + 6, beamY + 12);
-
-      ctx.closePath();
-
-      ctx.fill();
-
-
-
-      ctx.fillStyle = '#67e8f9';
-
-      ctx.font = 'bold 11px monospace';
-
-      ctx.textAlign = 'center';
-
-      ctx.fillText(`By = ${By_val.toFixed(1)} kg`, cxB, beamY + 78);
-
-
-
-      // Círculos de nudos
-
-      ctx.fillStyle = '#10b981';
-
-      ctx.beginPath(); ctx.arc(cxA, beamY, 4, 0, Math.PI*2); ctx.fill();
-
-      ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 1.2; ctx.stroke();
-
-
-
-      ctx.fillStyle = '#06b6d4';
-
-      ctx.beginPath(); ctx.arc(cxB, beamY, 4, 0, Math.PI*2); ctx.fill();
-
-      ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 1.2; ctx.stroke();
-
-
-
-      // Cotas inferiores
-
-      const dimY = beamY + 95;
-
-      for (let i = 0; i < state.numSpans; i++) {
-
-        const x1 = toCanvasX(coords[i]);
-
-        const x2 = toCanvasX(coords[i + 1]);
-
-        ctx.strokeStyle = '#475569';
-
-        ctx.lineWidth = 1;
-
-        ctx.beginPath();
-
-        ctx.moveTo(x1, dimY); ctx.lineTo(x2, dimY);
-
-        ctx.moveTo(x1, dimY - 3); ctx.lineTo(x1, dimY + 3);
-
-        ctx.moveTo(x2, dimY - 3); ctx.lineTo(x2, dimY + 3);
-
-        ctx.stroke();
-
-        ctx.fillStyle = '#94a3b8';
-
-        ctx.font = '10px monospace';
-
+      if (isFixedOnly) {
+        drawMomentArc(ctx, cxA, beamY, 24, false, pal.reacB);
+        ctx.fillStyle = pal.reacBText;
+        ctx.font = 'bold 11px monospace';
         ctx.textAlign = 'center';
+        ctx.fillText(`Ma = ${By_val.toFixed(1)} kg·m`, cxA + 36, beamY - 28);
+      } else if (xB !== null) {
+        const cxB = toCanvasX(xB);
+        ctx.strokeStyle = pal.reacB;
+        ctx.fillStyle = pal.reacB;
+        ctx.lineWidth = 3.5;
+        ctx.beginPath();
+        ctx.moveTo(cxB, beamY + 65);
+        ctx.lineTo(cxB, beamY + 5);
+        ctx.stroke();
+        ctx.beginPath();
+        ctx.moveTo(cxB, beamY);
+        ctx.lineTo(cxB - 6, beamY + 12);
+        ctx.lineTo(cxB + 6, beamY + 12);
+        ctx.closePath();
+        ctx.fill();
 
-        ctx.fillText(`L${i+1}=${state.spans[i]}m`, (x1 + x2) / 2, dimY - 3);
+        ctx.fillStyle = pal.reacBText;
+        ctx.font = 'bold 11px monospace';
+        ctx.textAlign = 'center';
+        ctx.fillText(`By = ${By_val.toFixed(1)} kg`, cxB, beamY + 78);
 
+        ctx.fillStyle = pal.reacB;
+        ctx.beginPath(); ctx.arc(cxB, beamY, 4, 0, Math.PI*2); ctx.fill();
+        ctx.strokeStyle = pal.nodeStroke; ctx.lineWidth = 1.2; ctx.stroke();
       }
 
+      // Círculo nudo A
+      ctx.fillStyle = pal.reacA;
+      ctx.beginPath(); ctx.arc(cxA, beamY, 4, 0, Math.PI*2); ctx.fill();
+      ctx.strokeStyle = pal.nodeStroke; ctx.lineWidth = 1.2; ctx.stroke();
+
+      // Cotas inferiores
+      const dimY = beamY + 95;
+      for (let i = 0; i < state.numSpans; i++) {
+        const x1 = toCanvasX(coords[i]);
+        const x2 = toCanvasX(coords[i + 1]);
+        ctx.strokeStyle = pal.dimLine;
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.moveTo(x1, dimY); ctx.lineTo(x2, dimY);
+        ctx.moveTo(x1, dimY - 3); ctx.lineTo(x1, dimY + 3);
+        ctx.moveTo(x2, dimY - 3); ctx.lineTo(x2, dimY + 3);
+        ctx.stroke();
+        ctx.fillStyle = pal.dimText;
+        ctx.font = '10px monospace';
+        ctx.textAlign = 'center';
+        ctx.fillText(`L${i+1}=${state.spans[i]}m`, (x1 + x2) / 2, dimY - 3);
+      }
+    }
+
+    // DCL INDIVIDUAL DE CADA CORTE (SIEMPRE EN FONDO BLANCO)
+    function renderCutDCLToDataURL(cutIndex, w = 420, h = 230) {
+      const c = document.createElement('canvas');
+      c.width = w;
+      c.height = h;
+      const ctx = c.getContext('2d');
+
+      // Fondo blanco puro obligatorio
+      ctx.fillStyle = '#ffffff';
+      ctx.fillRect(0, 0, w, h);
+
+      const coords = getNodeCoords();
+      const xStart = coords[cutIndex];
+      const xCut = xStart + state.spans[cutIndex] * 0.65;
+      if (xCut <= 0) return c.toDataURL('image/png').split(',')[1];
+
+      const padL = 42;
+      const padR = 92; // espacio para N, V, M
+      const beamY = 112;
+      const scaleX = (w - padL - padR) / xCut;
+      const toX = (xv) => padL + xv * scaleX;
+      const cutX = toX(xCut);
+
+      const supNodes = Object.keys(state.supports)
+        .map(Number)
+        .filter(n => n <= state.numSpans && state.supports[n] !== 'free')
+        .sort((a,b)=>a-b);
+      const isFixedOnly = (supNodes.length === 1 && state.supports[supNodes[0]] === 'fixed');
+      const idxA = supNodes.length > 0 ? supNodes[0] : 0;
+      const idxB = (!isFixedOnly && supNodes.length > 1) ? supNodes[1] : (isFixedOnly ? null : state.numSpans);
+
+      const palCut = {
+        supStroke: '#059669',
+        supFill: '#ecfdf5',
+        rollerFill: '#059669'
+      };
+
+      // 1. Cargas distribuidas hasta xCut
+      for (let j = 0; j <= cutIndex; j++) {
+        const q = state.distLoads[j] || 0;
+        if (q > 0) {
+          const x1 = toX(coords[j]);
+          const x2 = (j === cutIndex) ? cutX : toX(coords[j + 1]);
+          const blockH = 28;
+          const topY = beamY - blockH;
+
+          ctx.fillStyle = 'rgba(220, 38, 38, 0.10)';
+          ctx.fillRect(x1, topY, x2 - x1, blockH);
+          ctx.strokeStyle = '#dc2626';
+          ctx.lineWidth = 1.6;
+          ctx.beginPath();
+          ctx.moveTo(x1, topY);
+          ctx.lineTo(x2, topY);
+          ctx.stroke();
+
+          const numArr = Math.max(2, Math.floor((x2 - x1) / 18));
+          for (let a = 0; a <= numArr; a++) {
+            const ax = x1 + a * ((x2 - x1) / numArr);
+            drawArrowDown(ctx, ax, topY, beamY, '#dc2626');
+          }
+
+          ctx.fillStyle = '#b91c1c';
+          ctx.font = 'bold 10px monospace';
+          ctx.textAlign = 'center';
+          ctx.fillText(`${q} Kgf/m`, (x1 + x2) / 2, topY - 5);
+        }
+      }
+
+      // 2. Viga hasta el corte
+      ctx.strokeStyle = '#1e293b';
+      ctx.lineWidth = 5;
+      ctx.lineCap = 'butt';
+      ctx.beginPath();
+      ctx.moveTo(toX(0), beamY);
+      ctx.lineTo(cutX, beamY);
+      ctx.stroke();
+
+      // Línea de corte vertical derecha
+      ctx.strokeStyle = '#b45309';
+      ctx.lineWidth = 1.6;
+      ctx.setLineDash([4, 3]);
+      ctx.beginPath();
+      ctx.moveTo(cutX, beamY - 40);
+      ctx.lineTo(cutX, beamY + 46);
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      // 3. Apoyos presentes hasta nudo cutIndex
+      for (let j = 0; j <= cutIndex; j++) {
+        const sup = state.supports[j];
+        const nx = toX(coords[j]);
+        if (sup === 'pin') drawPinSupport(ctx, nx, beamY, palCut);
+        else if (sup === 'roller') drawRollerSupport(ctx, nx, beamY, palCut);
+        else if (sup === 'fixed') drawFixedSupport(ctx, nx, beamY, 'left', palCut);
+
+        if (j === idxA || j === idxB) {
+          ctx.fillStyle = '#059669';
+          ctx.beginPath(); ctx.arc(nx, beamY, 4, 0, Math.PI * 2); ctx.fill();
+          ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 1; ctx.stroke();
+          ctx.fillStyle = '#047857';
+          ctx.font = 'bold 10px sans-serif';
+          ctx.textAlign = 'center';
+          ctx.fillText(j === idxA ? 'Ay' : 'By', nx, beamY + 38);
+        }
+      }
+
+      // 4. Cargas puntuales en nudos j <= cutIndex
+      for (let j = 0; j <= cutIndex; j++) {
+        const P = state.pointLoads[j] || 0;
+        if (P > 0) {
+          const px = toX(coords[j]);
+          drawThickArrowDown(ctx, px, beamY - 46, beamY, '#dc2626');
+          ctx.fillStyle = '#b91c1c';
+          ctx.font = 'bold 10px monospace';
+          ctx.textAlign = 'center';
+          ctx.fillText(`${P} Kgf`, px, beamY - 52);
+        }
+      }
+
+      // 5. Momentos concentrados en nudos j <= cutIndex
+      for (let j = 0; j <= cutIndex; j++) {
+        const M = state.appliedMoments[j] || 0;
+        if (M !== 0) {
+          const mx = toX(coords[j]);
+          drawMomentArc(ctx, mx, beamY, 18, M > 0, '#7e22ce');
+          ctx.fillStyle = '#6b21a8';
+          ctx.font = 'bold 10px monospace';
+          ctx.textAlign = 'center';
+          ctx.fillText(`${M} Kgf·m`, mx, beamY - 24);
+        }
+      }
+
+      // 6. Esfuerzos internos en la cara del corte: N ->, V ↓, M ↺
+      const symX = cutX + 12;
+      // N horizontal derecha
+      ctx.strokeStyle = '#0f172a';
+      ctx.fillStyle = '#0f172a';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.moveTo(cutX + 4, beamY);
+      ctx.lineTo(cutX + 34, beamY);
+      ctx.stroke();
+      ctx.beginPath();
+      ctx.moveTo(cutX + 38, beamY);
+      ctx.lineTo(cutX + 30, beamY - 4);
+      ctx.lineTo(cutX + 30, beamY + 4);
+      ctx.closePath();
+      ctx.fill();
+      ctx.font = 'bold 11px sans-serif';
+      ctx.textAlign = 'left';
+      ctx.fillText('N', cutX + 41, beamY + 4);
+
+      // V vertical hacia abajo
+      drawThickArrowDown(ctx, symX, beamY + 4, beamY + 44, '#0f172a');
+      ctx.fillStyle = '#0f172a';
+      ctx.font = 'bold 11px sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText('V', symX - 11, beamY + 42);
+
+      // M antihorario
+      ctx.strokeStyle = '#0f172a';
+      ctx.lineWidth = 2;
+      ctx.beginPath();
+      ctx.arc(cutX + 26, beamY, 15, Math.PI * 0.55, Math.PI * 1.45, true);
+      ctx.stroke();
+      const tipX = cutX + 26 + 15 * Math.cos(Math.PI * 1.45);
+      const tipY = beamY + 15 * Math.sin(Math.PI * 1.45);
+      ctx.beginPath();
+      ctx.arc(tipX, tipY, 3, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.font = 'bold 11px sans-serif';
+      ctx.textAlign = 'left';
+      ctx.fillText('M', cutX + 42, beamY - 12);
+
+      // 7. Cotas inferiores
+      const dimY = beamY + 58;
+      for (let j = 0; j < cutIndex; j++) {
+        const x1 = toX(coords[j]);
+        const x2 = toX(coords[j + 1]);
+        ctx.strokeStyle = '#475569';
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.moveTo(x1, dimY); ctx.lineTo(x2, dimY);
+        ctx.moveTo(x1, dimY - 3); ctx.lineTo(x1, dimY + 3);
+        ctx.moveTo(x2, dimY - 3); ctx.lineTo(x2, dimY + 3);
+        ctx.stroke();
+        ctx.fillStyle = '#334155';
+        ctx.font = '9px monospace';
+        ctx.textAlign = 'center';
+        ctx.fillText(`${state.spans[j]}m`, (x1 + x2) / 2, dimY - 3);
+      }
+
+      // Cota general x_k desde 0 hasta el corte
+      const totY = beamY + 78;
+      ctx.strokeStyle = '#0369a1';
+      ctx.lineWidth = 1.2;
+      ctx.beginPath();
+      ctx.moveTo(toX(0), totY); ctx.lineTo(cutX, totY);
+      ctx.moveTo(toX(0), totY - 4); ctx.lineTo(toX(0), totY + 4);
+      ctx.moveTo(cutX, totY - 4); ctx.lineTo(cutX, totY + 4);
+      ctx.stroke();
+      ctx.fillStyle = '#0369a1';
+      ctx.font = 'bold 10px monospace';
+      ctx.textAlign = 'center';
+      ctx.fillText(`x${cutIndex + 1}`, (toX(0) + cutX) / 2, totY - 3);
+
+      return c.toDataURL('image/png').split(',')[1];
     }
 
 
@@ -2699,47 +2973,12 @@
 
 
 
-        // RENDERIZAR LAS DOS IMÁGENES DISTINTAS:
-
+        // RENDERIZAR LAS DOS IMÁGENES DISTINTAS (SIEMPRE EN FONDO BLANCO):
         // 1. Image2.png: Esquema físico normal
-
         // 2. Image3.png: DCL con reacciones y resultantes
-
         // 3. Image12.png: Esquema físico con cortes
-
-        const offCanvas = document.createElement('canvas');
-
-        offCanvas.width = 900;
-
-        offCanvas.height = 280;
-
-        const offCtx = offCanvas.getContext('2d');
-
-
-
-        // Esquema físico normal
-
-        const origMode = window.canvasViewMode;
-
-        window.canvasViewMode = 'beam';
-
-        renderBeamCanvas(); // Asegura canvas principal actualizado
-
-        const mainCanvas = document.getElementById('beamCanvas');
-
-        const imgPhysB64 = mainCanvas ? mainCanvas.toDataURL('image/png').split(',')[1] : '';
-
-
-
-        // DCL en offCanvas
-
-        renderDCLCanvas(offCtx, 900, 280);
-
-        const imgDclB64 = offCanvas.toDataURL('image/png').split(',')[1];
-
-        window.canvasViewMode = origMode;
-
-        renderBeamCanvas(); // Restaurar estado previo
+        const imgPhysB64 = renderWhiteExportPng('beam').split(',')[1];
+        const imgDclB64 = renderWhiteExportPng('dcl').split(',')[1];
 
 
 
@@ -2778,6 +3017,7 @@
       }
 
     }
+
 
 
 
@@ -3389,21 +3629,12 @@
 
 
 
-        const canvas = document.getElementById('beamCanvas');
-
-        if (canvas) {
-
-          const canvasUri = canvas.toDataURL('image/png');
-
-          const imgB64 = canvasUri.split(',')[1];
-
-          ['mathcad/media/Image2.png', 'mathcad/media/Image3.png', 'mathcad/media/Image12.png'].forEach(name => {
-
-            if (zip.file(name)) zip.file(name, imgB64, { base64: true });
-
-          });
-
-        }
+        // SIEMPRE EXPORTAR IMÁGENES CON FONDO BLANCO
+        const imgPhysB64 = renderWhiteExportPng('beam').split(',')[1];
+        const imgDclB64 = renderWhiteExportPng('dcl').split(',')[1];
+        if (zip.file('mathcad/media/Image2.png')) zip.file('mathcad/media/Image2.png', imgPhysB64, { base64: true });
+        if (zip.file('mathcad/media/Image3.png')) zip.file('mathcad/media/Image3.png', imgDclB64, { base64: true });
+        if (zip.file('mathcad/media/Image12.png')) zip.file('mathcad/media/Image12.png', imgPhysB64, { base64: true });
 
 
 
@@ -3433,6 +3664,743 @@
 
       }
 
+    }
+
+    // ==========================================
+    // GENERADOR FORMATO POR SECCIONES (POR TRAMOS ULIANOV)
+    // ==========================================
+    async function generateUlianovSeccionesMCDX() {
+      const btn = document.getElementById('btnDownloadUlianovSecciones');
+      const oldHtml = btn ? btn.innerHTML : '';
+      if (btn) {
+        btn.innerHTML = `<span class="animate-spin">⏳</span> Generando por secciones...`;
+        btn.disabled = true;
+      }
+
+      try {
+        let resp = await fetch('./PLANTILLA_ULIANOV_POR_SECCIONES.mcdx');
+        if (!resp.ok) {
+          resp = await fetch('./03.ULTIMA ACTUALIZACION/EJERCICIOS PRACTICA C2/EJERCICIO POR TRAMOS ULIANOV CUBA1111.mcdx');
+        }
+        if (!resp.ok) throw new Error('No se pudo cargar la plantilla base por secciones');
+
+        const blob = await resp.blob();
+        const zip = await JSZip.loadAsync(blob);
+
+        for (const fname of Object.keys(zip.files)) {
+          if (fname.endsWith('.xml')) {
+            let content = await zip.file(fname).async('string');
+            content = content.replace(/\s*Typography\.[a-zA-Z0-9]+="[^"]*"/g, '');
+            zip.file(fname, content);
+          }
+        }
+
+        const wsXmlStr = await zip.file('mathcad/worksheet.xml').async('string');
+        const parser = new DOMParser();
+        const xmlDoc = parser.parseFromString(wsXmlStr, 'application/xml');
+
+        const ML_NS = 'http://schemas.mathsoft.com/math50';
+        const WS_NS = 'http://schemas.mathsoft.com/worksheet50';
+        const P_NS = 'http://schemas.microsoft.com/winfx/2006/xaml/presentation';
+        const C_NS = 'clr-namespace:Ptc.Wpf;assembly=Ptc.Core';
+        const XML_NS = 'http://www.w3.org/XML/1998/namespace';
+
+        function mkId(name, subscript, labels, isContextual) {
+          const el = xmlDoc.createElementNS(ML_NS, 'ml:id');
+          if (labels !== null) el.setAttribute('labels', labels || 'VARIABLE');
+          if (isContextual === true) el.setAttribute('label-is-contextual', 'true');
+          el.setAttributeNS(XML_NS, 'xml:space', 'preserve');
+          if (subscript !== undefined && subscript !== null) {
+            const span = xmlDoc.createElementNS(P_NS, 'p:Span');
+            span.textContent = name;
+            const sub = xmlDoc.createElementNS(C_NS, 'c:Subscript');
+            sub.textContent = subscript.toString();
+            span.appendChild(sub);
+            el.appendChild(span);
+          } else {
+            el.textContent = name;
+          }
+          return el;
+        }
+
+        function mkReal(val) {
+          const el = xmlDoc.createElementNS(ML_NS, 'ml:real');
+          const num = parseFloat(val);
+          if (Math.abs(num) < 1e-10) {
+            el.textContent = '0';
+          } else if (Math.abs(num - Math.round(num)) < 1e-9) {
+            el.textContent = Math.round(num).toString();
+          } else {
+            el.textContent = num.toFixed(4).replace(/\.?0+$/, '');
+          }
+          return el;
+        }
+
+        function mkParens(child) {
+          const el = xmlDoc.createElementNS(ML_NS, 'ml:parens');
+          el.appendChild(child.cloneNode(true));
+          return el;
+        }
+
+        function mkApply(opName, ...args) {
+          const el = xmlDoc.createElementNS(ML_NS, 'ml:apply');
+          const op = xmlDoc.createElementNS(ML_NS, 'ml:' + opName);
+          el.appendChild(op);
+          for (let i = 0; i < args.length; i++) {
+            el.appendChild(args[i].cloneNode(true));
+          }
+          return el;
+        }
+
+        function buildChain(terms) {
+          let acc = null;
+          for (let i = 0; i < terms.length; i++) {
+            const sign = terms[i][0];
+            const elClone = terms[i][1].cloneNode(true);
+            if (!acc) {
+              if (sign === '+') acc = elClone;
+              else {
+                const isParens = (elClone.localName === 'parens' || (elClone.tagName || '').endsWith('parens'));
+                acc = mkApply('neg', isParens ? elClone : mkParens(elClone));
+              }
+            } else {
+              const op = (sign === '+') ? 'plus' : 'minus';
+              acc = mkApply(op, acc, elClone);
+            }
+          }
+          return acc || mkReal(0);
+        }
+
+        function mkPolySymResult(varName, varSub, c2, c1, c0) {
+          const r2 = Math.abs(c2) < 1e-7 ? 0 : c2;
+          const r1 = Math.abs(c1) < 1e-7 ? 0 : c1;
+          const r0 = Math.abs(c0) < 1e-7 ? 0 : c0;
+          const terms = [];
+          const xEl = () => mkId(varName, varSub, 'VARIABLE', false);
+
+          if (r2 !== 0) {
+            const abs2 = Math.abs(r2);
+            const term2 = (Math.abs(abs2 - 1) < 1e-9)
+              ? mkApply('pow', xEl(), mkReal(2))
+              : mkApply('mult', mkReal(abs2), mkApply('pow', xEl(), mkReal(2)));
+            terms.push([r2 > 0 ? '+' : '-', term2]);
+          }
+          if (r1 !== 0) {
+            const abs1 = Math.abs(r1);
+            const term1 = (Math.abs(abs1 - 1) < 1e-9)
+              ? xEl()
+              : mkApply('mult', mkReal(abs1), xEl());
+            terms.push([r1 > 0 ? '+' : '-', term1]);
+          }
+          if (r0 !== 0) {
+            terms.push([r0 > 0 ? '+' : '-', mkReal(Math.abs(r0))]);
+          }
+          if (terms.length === 0) return mkReal(0);
+          return buildChain(terms);
+        }
+
+        // Clonar nodos de referencia antes de limpiar regionsContainer
+        const regionsContainer = xmlDoc.getElementsByTagNameNS(WS_NS, 'regions')[0] || xmlDoc.querySelector('regions');
+        const origR0 = xmlDoc.querySelector('[region-id="0"]');
+        const origR2 = xmlDoc.querySelector('[region-id="2"]');
+        const origR3 = xmlDoc.querySelector('[region-id="3"]');
+        const origR5 = xmlDoc.querySelector('[region-id="5"]');
+        const origR6 = xmlDoc.querySelector('[region-id="6"]');   // sum Fy = 0
+        const origR7 = xmlDoc.querySelector('[region-id="7"]');   // sum Ma = 0
+        const origR8 = xmlDoc.querySelector('[region-id="8"]');   // By solve
+        const origR9 = xmlDoc.querySelector('[region-id="9"]');   // Ay solve
+        const origR10 = xmlDoc.querySelector('[region-id="10"]'); // Ay =
+        const origR11 = xmlDoc.querySelector('[region-id="11"]'); // 03. GRAFICAS...
+        const origR12 = xmlDoc.querySelector('[region-id="12"]'); // By =
+        const origR14 = xmlDoc.querySelector('[region-id="14"]'); // q := 700
+        const origR19 = xmlDoc.querySelector('[region-id="19"]'); // CORTE 1-1 banner
+        const origR22 = xmlDoc.querySelector('[region-id="22"]'); // V1(x1)
+        const origR23 = xmlDoc.querySelector('[region-id="23"]'); // M1(x1)
+        const origR48 = xmlDoc.querySelector('[region-id="48"]'); // x1 := 0,0.01..3
+        const origR53 = xmlDoc.querySelector('[region-id="53"]'); // Plot V
+        const origR54 = xmlDoc.querySelector('[region-id="54"]'); // Plot M
+
+        // Plantilla XamlPackage de CORTE
+        const cutPkgBytes = await zip.file('mathcad/xaml/FlowDocument19.XamlPackage').async('uint8array');
+        const cutPkgZip = await JSZip.loadAsync(cutPkgBytes);
+        const cutDocXamlTpl = await cutPkgZip.file('Xaml/Document.xaml').async('string');
+
+        async function makeCutFlowPackage(titleText) {
+          const pkg = new JSZip();
+          for (const entryName of Object.keys(cutPkgZip.files)) {
+            if (!cutPkgZip.files[entryName].dir) {
+              if (entryName === 'Xaml/Document.xaml') {
+                const updated = cutDocXamlTpl.replace(/CORTE\s+1-1/g, titleText);
+                pkg.file(entryName, updated);
+              } else {
+                const raw = await cutPkgZip.file(entryName).async('uint8array');
+                pkg.file(entryName, raw);
+              }
+            }
+          }
+          return await pkg.generateAsync({ type: 'uint8array' });
+        }
+
+        // Limpiar medios/xaml antiguos no fijos
+        const keepFixedDocs = new Set([
+          'mathcad/xaml/FlowDocument0.XamlPackage',
+          'mathcad/xaml/FlowDocument2.XamlPackage',
+          'mathcad/xaml/FlowDocument5.XamlPackage',
+          'mathcad/xaml/FlowDocument11.XamlPackage'
+        ]);
+        for (const fname of Object.keys(zip.files)) {
+          if (fname.startsWith('mathcad/media/') || (fname.startsWith('mathcad/xaml/') && !keepFixedDocs.has(fname))) {
+            zip.remove(fname);
+          }
+        }
+
+        // Datos estructurales actuales
+        const N = state.numSpans;
+        const coords = getNodeCoords();
+        const Ltot = coords[coords.length - 1];
+
+        const supNodes = Object.keys(state.supports)
+          .map(Number)
+          .filter(n => n <= N && state.supports[n] !== 'free')
+          .sort((a, b) => a - b);
+        const isFixedOnly = (supNodes.length === 1 && state.supports[supNodes[0]] === 'fixed');
+        const idxA = supNodes.length > 0 ? supNodes[0] : 0;
+        const idxB = (!isFixedOnly && supNodes.length > 1) ? supNodes[1] : (isFixedOnly ? null : N);
+        const xA = coords[idxA];
+        const xB = idxB !== null ? coords[idxB] : null;
+        const dAB = (xB !== null) ? (xB - xA) : 0.0;
+
+        // Consolidar cargas distribuidas en bloques continuos
+        const blocksQ = [];
+        let curQ = null;
+        for (let i = 0; i < N; i++) {
+          const qv = state.distLoads[i] || 0.0;
+          const xs = coords[i];
+          const xe = coords[i + 1];
+          if (qv !== 0) {
+            if (curQ === qv && blocksQ.length > 0) {
+              blocksQ[blocksQ.length - 1].len += state.spans[i];
+              blocksQ[blocksQ.length - 1].xe = xe;
+            } else {
+              blocksQ.push({ q: qv, xs: xs, len: state.spans[i], xe: xe });
+              curQ = qv;
+            }
+          } else {
+            curQ = null;
+          }
+        }
+        blocksQ.forEach((b, idx) => {
+          b.varName = 'q';
+          b.varSub = (blocksQ.length === 1) ? null : (idx + 1);
+        });
+
+        // Consolidar cargas puntuales activas
+        const pointList = [];
+        for (let i = 0; i <= N; i++) {
+          const pv = state.pointLoads[i] || 0.0;
+          if (pv !== 0) {
+            pointList.push({ val: pv, x: coords[i], nodeIdx: i, varName: 'P', varSub: pointList.length + 1 });
+          }
+        }
+
+        // Consolidar momentos aplicados activos
+        const momentList = [];
+        for (let i = 0; i <= N; i++) {
+          const mv = state.appliedMoments[i] || 0.0;
+          if (mv !== 0) {
+            momentList.push({ val: mv, x: coords[i], nodeIdx: i, varName: 'M', varSub: 0 });
+          }
+        }
+        if (momentList.length > 1) {
+          momentList.forEach((m, idx) => { m.varSub = idx + 1; });
+        }
+
+        // Calcular reacciones exactas
+        let totalDown = 0.0;
+        let momAroundA = 0.0;
+        for (const b of blocksQ) {
+          totalDown += b.q * b.len;
+          momAroundA += (b.q * b.len) * (b.xs + b.len / 2.0 - xA);
+        }
+        for (const p of pointList) {
+          totalDown += p.val;
+          momAroundA += p.val * (p.x - xA);
+        }
+        for (const m of momentList) {
+          momAroundA += m.val;
+        }
+
+        let AyVal = 0.0;
+        let ByVal = 0.0;
+        let MaVal = 0.0;
+        if (isFixedOnly) {
+          AyVal = totalDown;
+          MaVal = momAroundA;
+        } else {
+          ByVal = dAB !== 0 ? (momAroundA / dAB) : 0.0;
+          AyVal = totalDown - ByVal;
+        }
+
+        // Vaciar regiones para reconstruir en orden limpio
+        while (regionsContainer.firstChild) {
+          regionsContainer.removeChild(regionsContainer.firstChild);
+        }
+
+        let nextRegionId = 0;
+        let nextResultId = 0;
+        const relsList = [
+          { type: 'flowDocument', target: '/mathcad/xaml/FlowDocument0.XamlPackage', id: 'Rcb5850c4c19841d6' },
+          { type: 'flowDocument', target: '/mathcad/xaml/FlowDocument2.XamlPackage', id: 'R1a09933955824fbb' },
+          { type: 'flowDocument', target: '/mathcad/xaml/FlowDocument5.XamlPackage', id: 'Rdc18db757be94afc' },
+          { type: 'flowDocument', target: '/mathcad/xaml/FlowDocument11.XamlPackage', id: 'R07d9f0a663d64fac' }
+        ];
+
+        function appendRegion(el, top, left) {
+          el.setAttribute('region-id', (nextRegionId++).toString());
+          if (top !== undefined) el.setAttribute('top', top.toFixed(4));
+          if (left !== undefined) el.setAttribute('left', left.toFixed(4));
+          const mathEl = el.querySelector('math');
+          if (mathEl) {
+            mathEl.setAttribute('resultRef', (nextResultId++).toString());
+          }
+          regionsContainer.appendChild(el);
+          return el;
+        }
+
+        function mkImageRegion(relId, top, left, w, h) {
+          const r = origR3.cloneNode(true);
+          const png = r.querySelector('png');
+          if (png) {
+            png.setAttribute('item-idref', relId);
+            png.setAttribute('display-width', w.toString());
+            png.setAttribute('display-height', h.toString());
+          }
+          r.setAttribute('width', w.toString());
+          r.setAttribute('actualWidth', w.toString());
+          r.setAttribute('height', h.toString());
+          r.setAttribute('actualHeight', h.toString());
+          return appendRegion(r, top, left);
+        }
+
+        // Imágenes de Sección 01 en fondo blanco puro
+        const imgPhysB64 = renderWhiteExportPng('beam').split(',')[1];
+        const imgDclB64 = renderWhiteExportPng('dcl').split(',')[1];
+        zip.file('mathcad/media/ImagePhys.png', imgPhysB64, { base64: true });
+        zip.file('mathcad/media/ImageDCL.png', imgDclB64, { base64: true });
+        relsList.push({ type: 'image', target: '/mathcad/media/ImagePhys.png', id: 'RimgPhys' });
+        relsList.push({ type: 'image', target: '/mathcad/media/ImageDCL.png', id: 'RimgDCL' });
+
+        // 0. Título amarillo + 01. DCL
+        appendRegion(origR0.cloneNode(true), 18.8976, 18.8976);
+        appendRegion(origR2.cloneNode(true), 56.6929, 18.8976);
+        mkImageRegion('RimgPhys', 75.5906, 18.8976, 278, 86.5);
+        mkImageRegion('RimgDCL', 75.5906, 306.0, 278, 86.5);
+
+        // 2. Sección 02: Cálculo de reacciones
+        appendRegion(origR5.cloneNode(true), 192.0, 18.8976);
+        appendRegion(origR6.cloneNode(true), 226.0, 18.8976); // ∑Fy = 0
+        appendRegion(origR7.cloneNode(true), 226.0, 132.0);   // ∑Ma = 0
+
+        const eqMomTerms = [];
+        for (const b of blocksQ) {
+          const distToA = (b.xs + b.len / 2.0) - xA;
+          const coef = distToA >= 0 ? -b.q : b.q;
+          eqMomTerms.push(['+', mkApply('mult', mkApply('mult', mkReal(coef), mkParens(mkReal(b.len))), mkParens(mkReal(Math.abs(distToA))))]);
+        }
+        for (const p of pointList) {
+          const distToA = p.x - xA;
+          const coef = distToA >= 0 ? -p.val : p.val;
+          eqMomTerms.push(['+', mkApply('mult', mkReal(coef), mkParens(mkReal(Math.abs(distToA))))]);
+        }
+        if (isFixedOnly) {
+          eqMomTerms.push(['+', mkId('M', 'a', 'VARIABLE', false)]);
+        } else {
+          eqMomTerms.push(['+', mkApply('mult', mkId('B', 'y', 'VARIABLE', false), mkReal(dAB))]);
+        }
+        for (const m of momentList) {
+          eqMomTerms.push(['+', mkReal(-m.val)]);
+        }
+
+        const rMomSolve = origR8.cloneNode(true);
+        const rMomDef = rMomSolve.querySelector('define');
+        const unkMomName = isFixedOnly ? 'M' : 'B';
+        const unkMomSub = isFixedOnly ? 'a' : 'y';
+        const unkMomVal = isFixedOnly ? MaVal : ByVal;
+        rMomDef.replaceChild(mkId(unkMomName, unkMomSub, 'VARIABLE', false), rMomDef.children[0]);
+        const momSymApply = rMomSolve.querySelector('symEval > apply');
+        momSymApply.replaceChild(buildChain(eqMomTerms), momSymApply.children[1]);
+        const momCmdSeq = rMomSolve.querySelector('symEval > command > sequence');
+        momCmdSeq.replaceChild(mkId(unkMomName, unkMomSub, null, false), momCmdSeq.children[1]);
+        const momSymRes = rMomSolve.querySelector('symResult');
+        while (momSymRes.firstChild) momSymRes.removeChild(momSymRes.firstChild);
+        momSymRes.appendChild(mkReal(unkMomVal));
+        appendRegion(rMomSolve, 266.0, 18.8976);
+
+        const eqFyTerms = [];
+        for (const b of blocksQ) {
+          eqFyTerms.push(['+', mkApply('mult', mkReal(-b.q), mkParens(mkReal(b.len)))]);
+        }
+        eqFyTerms.push(['+', mkId('A', 'y', 'VARIABLE', false)]);
+        for (const p of pointList) {
+          eqFyTerms.push(['+', mkReal(-p.val)]);
+        }
+        if (!isFixedOnly) {
+          eqFyTerms.push(['+', mkParens(mkId('B', 'y', 'VARIABLE', true))]);
+        }
+
+        const rAySolve = origR9.cloneNode(true);
+        const aySymApply = rAySolve.querySelector('symEval > apply');
+        aySymApply.replaceChild(buildChain(eqFyTerms), aySymApply.children[1]);
+        const aySymRes = rAySolve.querySelector('symResult');
+        while (aySymRes.firstChild) aySymRes.removeChild(aySymRes.firstChild);
+        aySymRes.appendChild(mkReal(AyVal));
+        appendRegion(rAySolve, 306.0, 18.8976);
+
+        // Evaluaciones rápidas Ay = y By = (o Ma =)
+        appendRegion(origR10.cloneNode(true), 306.0, 480.0);
+        const rSecEval = origR12.cloneNode(true);
+        if (isFixedOnly) {
+          const evalId = rSecEval.querySelector('eval > id');
+          evalId.parentNode.replaceChild(mkId('M', 'a', 'VARIABLE', true), evalId);
+        }
+        appendRegion(rSecEval, 344.0, 480.0);
+
+        // 3. Sección 03: Gráficas + imagen resumen + variables de carga
+        appendRegion(origR11.cloneNode(true), 348.0, 18.8976);
+        mkImageRegion('RimgPhys', 378.0, 18.8976, 330, 102.7);
+
+        let varY = 382.0;
+        const loadVars = [];
+        for (const b of blocksQ) loadVars.push({ name: b.varName, sub: b.varSub, val: b.q });
+        for (const p of pointList) loadVars.push({ name: p.varName, sub: p.varSub, val: p.val });
+        for (const m of momentList) loadVars.push({ name: m.varName, sub: m.varSub, val: m.val });
+
+        for (const lv of loadVars) {
+          const rVar = origR14.cloneNode(true);
+          const defEl = rVar.querySelector('define');
+          defEl.replaceChild(mkId(lv.name, lv.sub, 'VARIABLE', false), defEl.children[0]);
+          defEl.replaceChild(mkReal(lv.val), defEl.children[1]);
+          const mathNode = rVar.querySelector('math');
+          let fmt = rVar.querySelector('formattingOverride');
+          if (!fmt) {
+            fmt = xmlDoc.createElementNS(WS_NS, 'formattingOverride');
+            mathNode.appendChild(fmt);
+          }
+          fmt.setAttribute('BackgroundColor', '#FFC3D9A5');
+          appendRegion(rVar, varY, 396.85);
+          varY += 25.0;
+        }
+
+        // 4. CORTES DINÁMICOS (CORTE 1-1 .. CORTE N-N)
+        let curY = Math.max(515.0, varY + 18.0);
+        let minV = 0, maxV = 0, minM = 0, maxM = 0;
+        const polyColors = [
+          '#FF00008B', '#FF000000', '#FFFF0000', '#FF068149', '#FFED1D2F',
+          '#FF2775A0', '#FF7E22CE', '#FFD97706', '#FF0891B2', '#FFBE123C'
+        ];
+
+        for (let cutIdx = 0; cutIdx < N; cutIdx++) {
+          const k = cutIdx + 1;
+          const xStart = coords[cutIdx];
+          const xEnd = coords[cutIdx + 1];
+
+          // Banner CORTE k-k
+          const pkgBytes = await makeCutFlowPackage(`CORTE ${k}-${k}`);
+          const pkgPath = `mathcad/xaml/FlowDocumentCut${k}.XamlPackage`;
+          const pkgRelId = `RcutDoc${k}`;
+          zip.file(pkgPath, pkgBytes);
+          relsList.push({ type: 'flowDocument', target: '/' + pkgPath, id: pkgRelId });
+
+          const rBanner = origR19.cloneNode(true);
+          const txtEl = rBanner.querySelector('text');
+          txtEl.setAttribute('item-idref', pkgRelId);
+          const inlineRuns = txtEl.getElementsByTagNameNS(P_NS, 'Run');
+          for (let rIdx = 0; rIdx < inlineRuns.length; rIdx++) {
+            if (/CORTE/.test(inlineRuns[rIdx].textContent || '')) {
+              inlineRuns[rIdx].textContent = `CORTE ${k}-${k}`;
+            }
+          }
+          appendRegion(rBanner, curY, 18.8976);
+
+          // Imagen DCL individual del corte en fondo blanco
+          const cutImgB64 = renderCutDCLToDataURL(cutIdx, 420, 230);
+          const cutImgPath = `mathcad/media/ImageCut${k}.png`;
+          const cutImgRelId = `RcutImg${k}`;
+          zip.file(cutImgPath, cutImgB64, { base64: true });
+          relsList.push({ type: 'image', target: '/' + cutImgPath, id: cutImgRelId });
+          mkImageRegion(cutImgRelId, curY + 26.0, 18.8976, 146, 80);
+
+          // ∑Fy = 0 y ∑Ma = 0
+          appendRegion(origR6.cloneNode(true), curY + 22.0, 185.0);
+          appendRegion(origR7.cloneNode(true), curY + 22.0, 295.0);
+
+          // Construcción simbólica y cálculo analítico exacto
+          const eqVTerms = [];
+          const eqMTerms = [];
+          let vSlope = 0.0, vConst = 0.0;
+          let mC2 = 0.0, mC1 = 0.0, mC0 = 0.0;
+
+          for (const b of blocksQ) {
+            if (b.xe <= xStart + 1e-9) {
+              const xcg = b.xs + b.len / 2.0;
+              eqVTerms.push(['-', mkParens(mkApply('mult', mkId(b.varName, b.varSub, 'VARIABLE', true), mkReal(b.len)))]);
+              vConst -= b.q * b.len;
+
+              const dxCg = (xcg === 0)
+                ? mkId('x', k, 'VARIABLE', false)
+                : mkParens(mkApply('minus', mkId('x', k, 'VARIABLE', false), mkReal(xcg)));
+              eqMTerms.push(['+', mkApply('mult', mkParens(mkApply('mult', mkId(b.varName, b.varSub, 'VARIABLE', true), mkReal(b.len))), dxCg)]);
+              mC1 -= b.q * b.len;
+              mC0 += b.q * b.len * xcg;
+            } else if (b.xs <= xStart + 1e-9 && b.xe >= xEnd - 1e-9) {
+              const dxStart = (b.xs === 0)
+                ? mkId('x', k, 'VARIABLE', false)
+                : mkParens(mkApply('minus', mkId('x', k, 'VARIABLE', false), mkReal(b.xs)));
+              eqVTerms.push(['-', mkParens(mkApply('mult', mkId(b.varName, b.varSub, 'VARIABLE', true), dxStart))]);
+              vSlope -= b.q;
+              vConst += b.q * b.xs;
+
+              eqMTerms.push(['+', mkApply('mult',
+                mkParens(mkApply('mult', mkId(b.varName, b.varSub, 'VARIABLE', true), dxStart)),
+                mkParens(mkApply('div', dxStart, mkReal(2)))
+              )]);
+              mC2 -= b.q / 2.0;
+              mC1 += b.q * b.xs;
+              mC0 -= b.q * (b.xs * b.xs) / 2.0;
+            }
+          }
+
+          if (xA <= xStart + 1e-9) {
+            eqVTerms.push(['+', mkId('A', 'y', 'VARIABLE', true)]);
+            vConst += AyVal;
+
+            const dxA = (xA === 0)
+              ? mkId('x', k, 'VARIABLE', false)
+              : mkParens(mkApply('minus', mkId('x', k, 'VARIABLE', false), mkReal(xA)));
+            eqMTerms.push(['-', mkApply('mult', mkId('A', 'y', 'VARIABLE', true), dxA)]);
+            mC1 += AyVal;
+            mC0 -= AyVal * xA;
+
+            if (isFixedOnly) {
+              eqMTerms.push(['+', mkId('M', 'a', 'VARIABLE', true)]);
+              mC0 -= MaVal;
+            }
+          }
+
+          if (!isFixedOnly && xB !== null && xB <= xStart + 1e-9) {
+            eqVTerms.push(['+', mkId('B', 'y', 'VARIABLE', true)]);
+            vConst += ByVal;
+
+            const dxB = (xB === 0)
+              ? mkId('x', k, 'VARIABLE', false)
+              : mkParens(mkApply('minus', mkId('x', k, 'VARIABLE', false), mkReal(xB)));
+            eqMTerms.push(['-', mkApply('mult', mkId('B', 'y', 'VARIABLE', true), dxB)]);
+            mC1 += ByVal;
+            mC0 -= ByVal * xB;
+          }
+
+          for (const p of pointList) {
+            if (p.x <= xStart + 1e-9) {
+              eqVTerms.push(['-', mkId(p.varName, p.varSub, 'VARIABLE', true)]);
+              vConst -= p.val;
+
+              const dxP = (p.x === 0)
+                ? mkId('x', k, 'VARIABLE', false)
+                : mkParens(mkApply('minus', mkId('x', k, 'VARIABLE', false), mkReal(p.x)));
+              eqMTerms.push(['+', mkApply('mult', mkId(p.varName, p.varSub, 'VARIABLE', true), dxP)]);
+              mC1 -= p.val;
+              mC0 += p.val * p.x;
+            }
+          }
+
+          for (const m of momentList) {
+            if (m.x <= xStart + 1e-9) {
+              eqMTerms.push(['-', mkId(m.varName, m.varSub, 'VARIABLE', true)]);
+              mC0 += m.val;
+            }
+          }
+
+          eqVTerms.push(['-', mkId('V', null, null, false)]);
+          eqMTerms.push(['+', mkId('M', null, null, false)]);
+
+          // Acumular min/max reales para escalar gráficas
+          for (let s = 0; s <= 20; s++) {
+            const xsmp = xStart + (xEnd - xStart) * (s / 20);
+            const vv = vSlope * xsmp + vConst;
+            const mm = mC2 * xsmp * xsmp + mC1 * xsmp + mC0;
+            if (vv < minV) minV = vv;
+            if (vv > maxV) maxV = vv;
+            if (mm < minM) minM = mm;
+            if (mm > maxM) maxM = mm;
+          }
+
+          // Región V_k(x_k)
+          const rVk = origR22.cloneNode(true);
+          const vFn = rVk.querySelector('define > function');
+          vFn.replaceChild(mkId('V', k, 'VARIABLE', false), vFn.children[0]);
+          const vBv = vFn.querySelector('boundVars');
+          vBv.replaceChild(mkId('x', k, 'VARIABLE', false), vBv.children[0]);
+          const vSymApply = rVk.querySelector('symEval > apply');
+          vSymApply.replaceChild(buildChain(eqVTerms), vSymApply.children[1]);
+          const vSymRes = rVk.querySelector('symResult');
+          while (vSymRes.firstChild) vSymRes.removeChild(vSymRes.firstChild);
+          vSymRes.appendChild(mkPolySymResult('x', k, 0, vSlope, vConst));
+          appendRegion(rVk, curY + 62.0, 185.0);
+
+          // Región M_k(x_k)
+          const rMk = origR23.cloneNode(true);
+          const mFn = rMk.querySelector('define > function');
+          mFn.replaceChild(mkId('M', k, 'VARIABLE', false), mFn.children[0]);
+          const mBv = mFn.querySelector('boundVars');
+          mBv.replaceChild(mkId('x', k, 'VARIABLE', false), mBv.children[0]);
+          const mSymApply = rMk.querySelector('symEval > apply');
+          mSymApply.replaceChild(buildChain(eqMTerms), mSymApply.children[1]);
+          const mSymRes = rMk.querySelector('symResult');
+          while (mSymRes.firstChild) mSymRes.removeChild(mSymRes.firstChild);
+          mSymRes.appendChild(mkPolySymResult('x', k, mC2, mC1, mC0));
+          const mLeft = eqMTerms.length >= 4 ? 0.0 : 18.8976;
+          appendRegion(rMk, curY + 114.0, mLeft);
+
+          curY += 176.0;
+        }
+
+        // 5. INTERVALOS x_1 .. x_N (máximo 5 por fila)
+        for (let cutIdx = 0; cutIdx < N; cutIdx++) {
+          const k = cutIdx + 1;
+          const xStart = coords[cutIdx];
+          const xEnd = coords[cutIdx + 1];
+          const spanLen = xEnd - xStart;
+          const step = spanLen <= 0.05 ? 0.001 : 0.01;
+          const rStart = (cutIdx === 0) ? 0 : (xStart + step);
+          const rSecond = rStart + step;
+
+          const rRange = origR48.cloneNode(true);
+          const rDef = rRange.querySelector('define');
+          rDef.replaceChild(mkId('x', k, 'VARIABLE', false), rDef.children[0]);
+          const rng = rDef.querySelector('range');
+          const seq = rng.querySelector('sequence');
+          seq.replaceChild(mkReal(rStart), seq.children[0]);
+          seq.replaceChild(mkReal(rSecond), seq.children[1]);
+          rng.replaceChild(mkReal(xEnd), rng.children[1]);
+
+          const rowIdx = Math.floor(cutIdx / 5);
+          const colIdx = cutIdx % 5;
+          appendRegion(rRange, curY + rowIdx * 28.0, 18.8976 + colIdx * 112.0);
+        }
+
+        const rangeRows = Math.ceil(N / 5);
+        let plotY = curY + rangeRows * 28.0 + 18.0;
+
+        // Helper para construir cada gráfico 2D multipista
+        function buildMultiTracePlot(origPlot, fnName, yMinVal, yMaxVal, topPos) {
+          const rPlot = origPlot.cloneNode(true);
+          const tracesEl = rPlot.querySelector('traces');
+          while (tracesEl.firstChild) tracesEl.removeChild(tracesEl.firstChild);
+
+          for (let k = 1; k <= N; k++) {
+            const tr = xmlDoc.createElementNS(WS_NS, 'trace');
+            tr.setAttribute('resultRef', (nextResultId++).toString());
+            const ts = xmlDoc.createElementNS(WS_NS, 'traceStyle');
+            ts.setAttribute('color', polyColors[(k - 1) % polyColors.length]);
+            ts.setAttribute('symbol', 'none');
+            ts.setAttribute('line-weight', '1');
+            ts.setAttribute('line-style', 'Solid');
+            ts.textContent = 'lines';
+            tr.appendChild(ts);
+            tracesEl.appendChild(tr);
+          }
+
+          const xAxis = rPlot.querySelector('xAxis');
+          if (xAxis) {
+            xAxis.setAttribute('start', '0');
+            xAxis.setAttribute('end', Math.ceil(Ltot + 1.0).toString());
+            const xAline = xAxis.querySelector('axisLine');
+            if (xAline) xAline.setAttribute('positionticmark', Math.max(1, Math.round(Ltot / 6.0)).toString());
+            const xEqs = xAxis.querySelector('plotEquations');
+            while (xEqs.firstChild) xEqs.removeChild(xEqs.firstChild);
+            for (let k = 1; k <= N; k++) {
+              const pe = xmlDoc.createElementNS(WS_NS, 'plotEquation');
+              const m1 = xmlDoc.createElementNS(WS_NS, 'math');
+              m1.appendChild(mkId('x', k, 'VARIABLE', true));
+              const m2 = xmlDoc.createElementNS(WS_NS, 'math');
+              m2.appendChild(xmlDoc.createElementNS(ML_NS, 'ml:placeholder'));
+              pe.appendChild(m1);
+              pe.appendChild(m2);
+              xEqs.appendChild(pe);
+            }
+          }
+
+          const yAxis = rPlot.querySelector('yAxis');
+          if (yAxis) {
+            let yLo = yMinVal < 0 ? Math.floor(yMinVal * 1.15) : 0;
+            let yHi = yMaxVal > 0 ? Math.ceil(yMaxVal * 1.15) : 0;
+            if (yLo === yHi) { yLo = -10; yHi = 10; }
+            yAxis.setAttribute('start', yLo.toString());
+            yAxis.setAttribute('end', yHi.toString());
+            const yAline = yAxis.querySelector('axisLine');
+            if (yAline) yAline.setAttribute('positionticmark', '0');
+            const yEqs = yAxis.querySelector('plotEquations');
+            while (yEqs.firstChild) yEqs.removeChild(yEqs.firstChild);
+            for (let k = 1; k <= N; k++) {
+              const pe = xmlDoc.createElementNS(WS_NS, 'plotEquation');
+              const m1 = xmlDoc.createElementNS(WS_NS, 'math');
+              const app = xmlDoc.createElementNS(ML_NS, 'ml:apply');
+              app.appendChild(mkId(fnName, k, 'VARIABLE', true));
+              app.appendChild(mkId('x', k, 'VARIABLE', true));
+              m1.appendChild(app);
+              const m2 = xmlDoc.createElementNS(WS_NS, 'math');
+              m2.appendChild(xmlDoc.createElementNS(ML_NS, 'ml:placeholder'));
+              pe.appendChild(m1);
+              pe.appendChild(m2);
+              yEqs.appendChild(pe);
+            }
+          }
+
+          rPlot.setAttribute('region-id', (nextRegionId++).toString());
+          rPlot.setAttribute('top', topPos.toFixed(4));
+          rPlot.setAttribute('left', '18.8976');
+          regionsContainer.appendChild(rPlot);
+        }
+
+        buildMultiTracePlot(origR53, 'V', minV, maxV, plotY);
+        buildMultiTracePlot(origR54, 'M', minM, maxM, plotY + 465.0);
+
+        // 6. Reconstruir worksheet.xml, worksheet.xml.rels y result.xml
+        const serializer = new XMLSerializer();
+        zip.file('mathcad/worksheet.xml', serializer.serializeToString(xmlDoc));
+
+        const relsXml =
+          `<?xml version="1.0" encoding="utf-8"?>` +
+          `<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">` +
+          relsList.map(r =>
+            `<Relationship Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/${r.type}" Target="${r.target}" Id="${r.id}" />`
+          ).join('') +
+          `</Relationships>`;
+        zip.file('mathcad/_rels/worksheet.xml.rels', relsXml);
+
+        const resultItems = [];
+        for (let rid = 0; rid < nextResultId; rid++) {
+          resultItems.push(`<resultData result-id="${rid}" calculation-status="OutOfDate" />`);
+        }
+        const resultXml =
+          `<?xml version="1.0" encoding="utf-8"?>` +
+          `<resultsList xmlns:ml="http://schemas.mathsoft.com/math50" xmlns:u="http://schemas.mathsoft.com/units10" xmlns="http://schemas.mathsoft.com/result10">` +
+          resultItems.join('') +
+          `</resultsList>`;
+        zip.file('mathcad/result.xml', resultXml);
+
+        const finalBlob = await zip.generateAsync({ type: 'blob' });
+        saveAs(finalBlob, `EJERCICIO_01_POR_SECCIONES_ULIANOV_${N}Tramos.mcdx`);
+        showToast('📐 ¡Formato por Secciones (Ulianov) descargado con éxito!');
+      } catch (err) {
+        console.error('Error generando formato por secciones:', err);
+        showToast('Error al generar formato por secciones: ' + (err.message || err));
+      } finally {
+        if (btn) {
+          btn.innerHTML = oldHtml;
+          btn.disabled = false;
+        }
+      }
     }
 
 
